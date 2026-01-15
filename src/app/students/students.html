@@ -1,0 +1,32 @@
+<p>students works!</p>
+
+
+<!-- disabled is property of button -->
+<!-- <label for="studentid"> Enter roll:</label>
+<input type="number" name="studentid" id="studentid" [value]="roll">
+<br/>
+<label for="studentname"> Enter name:</label>
+
+<input type="text" name="studentname" id="studentname" [value]="name"> -->
+<br/>
+
+<label for="studentid"> Enter roll:</label>
+<input type="number" name="studentid" id="studentid" [(ngModel)]="roll">
+<br/>
+<label for="studentname"> Enter name:</label>
+
+<input type="text" name="studentname" id="studentname" [(ngModel)]="name" (blur)="convertToUppercase()">
+<p>You entered {{roll}} and {{name}}</p>
+
+<button [disabled]="available">{{name}} is Attentive  </button>
+<br/>
+
+<br/>
+
+
+<button (click)="enable()">Enable</button>
+<button (click)="disable()">Disable</button>
+<br/>
+<button (click)="whenclicked()">click here</button>
+<input type="number" name="btn" id="btn" [value]="numberoftimesclicked">
+<!-- <p>Button clicked: {{numberoftimesclicked}}</p> -->

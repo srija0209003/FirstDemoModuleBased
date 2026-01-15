@@ -1,0 +1,44 @@
+<!-- <p>customer works!</p>
+<h1>{{customerid}}</h1>
+<input type="text" name="" id="" #custname>
+<button (click)="showmessage(custname.value)">Greet</button>
+
+<input type="text" name="" id="" [(ngModel)]="customerid">
+<button (click)="print(customerid)">Pass Parameters</button>
+<div>
+<button *ngFor="let c of customerlist" (click)="showSelectedCustomer(c)">Select {{c.id}} {{c.name}}</button>
+</div>
+<label for="eventtarg" >Event Target</label>
+<input type="text" (input)="oninput($event)">
+
+<form>
+  <fieldset>
+    <label for="username">Enter Username:</label>
+    <input type="text" id="username" (input)="readusername($event)">
+    <br/>
+    <label for="password">Enter Password:</label>
+    <input type="password" id="password">
+    <br/>
+    <button type="submit">Login</button>
+  </fieldset>
+</form> -->
+
+<!-- <app-products></app-products> -->
+<!-- 
+Tasks -->
+<p> Welcome {{name}}!! Age:{{age}}</p>
+
+<button [disabled]="isthere">Check</button>
+<br/>
+<input type="text" name="" id="" [value]="name">
+
+<br/>
+  <label for="username">Enter Username:</label>
+    <input type="text" id="username" [(ngModel)]="username" >
+    <br/>
+    <label for="email">Enter email:</label>
+    <input type="email" id="email" [(ngModel)]="email">
+
+<p>You entered {{username}} and {{email}}</p>
+
+<img [src]="imagePath" height=500px width="500px" alt="Dynamic Photo"> 
